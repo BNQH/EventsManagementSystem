@@ -109,34 +109,6 @@ mvn javafx:run
 
 ---
 
-## 📷 Screenshots
-
-You can add screenshots here after uploading them to GitHub.
-
-Example:
-
-```
-images/
-├── login.png
-├── admin-dashboard.png
-├── user-dashboard.png
-├── cart.png
-```
-
-Then display them like this:
-
-```markdown
-### Login Screen
-
-![Login](images/login.png)
-
-### Admin Dashboard
-
-![Admin](images/admin-dashboard.png)
-```
-
----
-
 ## 📁 Data Storage
 
 The application stores information locally, including:
@@ -149,15 +121,6 @@ These files are automatically managed by the application.
 
 ---
 
-## 👥 Authors
-
-**Bader Alqahtani**
-
-King Fahd University of Petroleum and Minerals (KFUPM)
-
-ICS108 – Object-Oriented Programming
-
----
 
 ## 📚 Course Information
 
