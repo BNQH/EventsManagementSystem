@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="500.0" prefWidth="700.0" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.icsr.pastController">
+   <top>
+      <AnchorPane prefHeight="55.0" prefWidth="744.0" style="-fx-background-color: #8a1a12;" BorderPane.alignment="CENTER">
+         <children>
+            <Text fill="WHITE" layoutX="93.0" layoutY="48.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Welcome To The Admin Dashboard!" underline="true">
+               <font>
+                  <Font name="Tw Cen MT Condensed Extra Bold" size="40.0" />
+               </font>
+            </Text>
+            <Button layoutX="4.0" layoutY="7.0" mnemonicParsing="false" onAction="#welcScene" prefHeight="43.0" prefWidth="53.0" style="-fx-background-color: #8a1a12;">
+               <graphic>
+                  <ImageView fitHeight="34.0" fitWidth="33.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@download__1_-removebg-preview.png" />
+                     </image>
+                  </ImageView>
+               </graphic>
+            </Button>
+         </children></AnchorPane>
+   </top>
+   <right>
+      <AnchorPane prefHeight="430.0" prefWidth="600.0" BorderPane.alignment="CENTER">
+         <children>
+            <TableView fx:id="tableView" layoutX="21.0" layoutY="31.0" prefHeight="410.0" prefWidth="540.0">
+              <columns>
+                <TableColumn fx:id="title" onEditCommit="#titleEdit" prefWidth="75.0" sortable="false" text="Title" />
+                <TableColumn fx:id="category" onEditCommit="#categoryEdit" prefWidth="75.0" sortable="false" text="Category" />
+                  <TableColumn fx:id="description" onEditCommit="#descriotionEdit" prefWidth="75.0" sortable="false" text="Description" />
+                  <TableColumn fx:id="date" onEditCommit="#dataEdit" prefWidth="75.0" sortable="false" text="Date" />
+                  <TableColumn fx:id="time" onEditCommit="#timeEdit" prefWidth="75.0" sortable="false" text="Duration" />
+                  <TableColumn fx:id="location" onEditCommit="#locationEdit" prefWidth="88.0" sortable="false" text="Location" />
+                  <TableColumn fx:id="capacity" onEditCommit="#capacityEdit" prefWidth="74.4000244140625" sortable="false" text="AV Seats" />
+              </columns>
+            </TableView>
+            <Text fontSmoothingType="LCD" layoutX="211.0" layoutY="21.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Past Events" textAlignment="CENTER" wrappingWidth="150.326171875">
+               <font>
+                  <Font size="19.0" />
+               </font>
+            </Text>
+            <Button layoutX="376.0" layoutY="3.0" mnemonicParsing="false" onAction="#upcomingbotton" prefHeight="18.0" prefWidth="82.0" style="-fx-background-color: #8a1a12;" text="upcoming" textFill="WHITE">
+               <font>
+                  <Font name="Tw Cen MT Condensed Extra Bold" size="14.0" />
+               </font></Button>
+         </children>
+      </AnchorPane>
+   </right>
+   <left>
+      <AnchorPane prefHeight="430.0" prefWidth="133.0" BorderPane.alignment="CENTER">
+         <children>
+            <Text layoutX="3.0" layoutY="24.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Adding Events">
+               <font>
+                  <Font name="Tw Cen MT Condensed Extra Bold" size="22.0" />
+               </font>
+            </Text>
+            <TextField fx:id="eventTitle" layoutX="7.0" layoutY="50.0" prefHeight="29.0" prefWidth="152.0" />
+            <Text layoutX="9.0" layoutY="46.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Event Title:" />
+            <Text layoutX="9.0" layoutY="94.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Event Category:" />
+            <TextField fx:id="eventCategory" layoutX="7.0" layoutY="99.0" prefHeight="29.0" prefWidth="152.0" />
+            <Text layoutX="9.0" layoutY="145.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Event Description:" />
+            <Text layoutX="9.0" layoutY="191.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Event Date:" />
+            <Text layoutX="8.0" layoutY="239.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Duration (hh-mm):" />
+            <TextField fx:id="eventTime" layoutX="7.0" layoutY="245.0" prefHeight="29.0" prefWidth="152.0" />
+            <Text layoutX="9.0" layoutY="287.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Location:" />
+            <TextField fx:id="eventLocation" layoutX="7.0" layoutY="292.0" prefHeight="29.0" prefWidth="151.0" />
+            <Text layoutX="9.0" layoutY="335.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Available Seats:" />
+            <TextField fx:id="eventCapacity" layoutX="7.0" layoutY="338.0" prefHeight="29.0" prefWidth="151.0" />
+            <TextField fx:id="eventDescription" layoutX="7.0" layoutY="149.0" prefHeight="29.0" prefWidth="151.0" />
+            <Button layoutX="29.0" layoutY="369.0" mnemonicParsing="false" onAction="#addButton" prefHeight="29.0" prefWidth="100.0" style="-fx-background-color: #3eabcc;" text="Insert" />
+            <Button layoutX="29.0" layoutY="401.0" mnemonicParsing="false" onAction="#deleteButton" prefHeight="29.0" prefWidth="100.0" style="-fx-background-color: red;" text="Delete" />
+            <TextField fx:id="eventDate" layoutX="9.0" layoutY="195.0" prefHeight="29.0" prefWidth="149.0" />
+         </children>
+      </AnchorPane>
+   </left>
+</BorderPane>
